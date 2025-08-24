@@ -1,0 +1,498 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: black;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+nav .container .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .wrapper .figma {
+  margin-left: 100px;
+}
+nav .container .wrapper ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-right: 150px;
+}
+nav .container .wrapper ul a {
+  text-decoration: none;
+  color: white;
+}
+nav .container .wrapper ul .login {
+  background-color: black;
+  width: 109px;
+  height: 52px;
+  color: white;
+  border: none;
+  border: 1px solid;
+  font-weight: 500;
+  margin-left: 90px;
+  font-size: 17px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+}
+
+.boshi .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: black;
+  padding-top: 20px;
+}
+.boshi .container .wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.boshi .container .wrapper .text {
+  width: 732px;
+  height: 280px;
+  margin-left: 250px;
+}
+.boshi .container .wrapper .text h1 {
+  width: 759px;
+  height: 196px;
+  font-weight: 500;
+  padding-right: 100px;
+  font-size: 80px;
+  line-height: 88px;
+  letter-spacing: 0.2px;
+  text-align: center;
+  color: white;
+}
+.boshi .container .wrapper .text p {
+  width: 602px;
+  height: 80px;
+  font-weight: 400;
+  padding-left: 50px;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.2px;
+  text-align: center;
+  color: white;
+}
+.boshi .container .wrapper .tugmalar {
+  gap: 20px;
+  margin-left: 430px;
+}
+.boshi .container .wrapper .tugmalar .tugbir {
+  width: 174px;
+  height: 65px;
+  gap: 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border: 1px solid;
+  transition: 0.3s ease-in-out;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+}
+.boshi .container .wrapper .tugmalar .tugbir:hover {
+  background-color: #4452FE;
+  border: 1px solid #4452FE;
+}
+
+.orta .container {
+  max-width: 1220px;
+  height: 993px;
+  margin: 0 auto;
+  padding-top: 50px;
+  background-image: url("./screens (4).png");
+  background-color: black;
+}
+
+.tagi .container {
+  max-width: 1220px;
+  height: 1100px;
+  padding-top: 120px;
+  margin: 0 auto;
+  position: relative;
+  background-color: #181818;
+}
+.tagi .container .wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.tagi .container .wrapper h1 {
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 62px;
+  letter-spacing: 0.2px;
+  text-align: center;
+  color: white;
+}
+.tagi .container .wrapper p {
+  font-weight: 400;
+  font-size: 20px;
+  width: 562px;
+  margin-top: 20px;
+  margin-left: 320px;
+  text-align: center;
+  line-height: 30px;
+  letter-spacing: 0.2px;
+  color: white;
+}
+.tagi .container .wrapper .malumot {
+  position: relative;
+  margin-top: 40px;
+  margin-left: 50px;
+}
+.tagi .container .wrapper .kichik {
+  position: absolute;
+  right: 380px;
+  top: 450px;
+}
+.tagi .container .ong {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  gap: 30px;
+  top: 360px;
+  left: 850px;
+}
+.tagi .container .ong img {
+  width: 269px;
+  height: 196px;
+}
+
+.past .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding-top: 100px;
+  height: 1000px;
+  background-color: #181818;
+}
+.past .container .wrapper .content {
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 62px;
+  text-align: center;
+  color: white;
+  letter-spacing: 0.2px;
+}
+.past .container .wrapper .we {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+  margin-top: 30px;
+  width: 509px;
+  margin-left: 360px;
+  color: white;
+  letter-spacing: 0.2px;
+  text-align: center;
+}
+.past .container .wrapper .cards {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+  margin-left: 130px;
+}
+.past .container .wrapper .cards .card {
+  width: 476px;
+  height: 624px;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  border: 1px solid #D3D3D3;
+  transition: 0.3s ease-in-out;
+}
+.past .container .wrapper .cards .card:hover {
+  box-shadow: 0px 4px 31px 0px rgba(0, 0, 0, 0.1490196078);
+}
+.past .container .wrapper .cards .card .work {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  margin-top: 60px;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+.past .container .wrapper .cards .card .ever {
+  width: 228px;
+  height: 72px;
+  margin-top: 20px;
+  text-align: center;
+  margin-left: 125px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #5C5C5C;
+  letter-spacing: 0.2px;
+}
+.past .container .wrapper .cards .card .signbir {
+  width: 157px;
+  height: 52px;
+  margin-left: 170px;
+  margin-top: 20px;
+  background-color: white;
+  color: #4452FE;
+  border: 3px solid #4452FE;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+  transition: 0.3s ease-in-out;
+}
+.past .container .wrapper .cards .card .signbir:hover {
+  background-color: #4452FE;
+  color: white;
+}
+.past .container .wrapper .cards .card .signikki {
+  width: 157px;
+  height: 52px !important;
+  margin-left: 170px;
+  margin-top: 20px;
+  background-color: white;
+  color: #4452FE;
+  border: 3px solid #4452FE;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+  transition: 0.3s ease-in-out;
+}
+.past .container .wrapper .cards .card .signikki:hover {
+  background-color: #4452FE;
+  color: white;
+}
+.past .container .wrapper .cards .card .classbir {
+  width: 405px;
+  margin-top: 40px;
+  margin-left: 25px;
+  padding-top: 50px;
+}
+.past .container .wrapper .cards .card .classikki {
+  margin-top: 10px;
+  padding-top: 20px;
+  height: 340px;
+  width: 430px;
+  margin-left: 25px;
+}
+
+#past .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  height: 1000px;
+  background-color: #181818;
+}
+#past .container .wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+#past .container .wrapper h1 {
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 62px;
+  text-align: center;
+  color: white;
+  letter-spacing: 0.2px;
+}
+#past .container .wrapper p {
+  font-weight: 400;
+  font-size: 20px;
+  width: 489px;
+  line-height: 30px;
+  margin-top: 20px;
+  margin-left: 380px;
+  text-align: center;
+  color: white;
+  letter-spacing: 0.2px;
+}
+#past .container .wrapper .rasmlar {
+  display: flex;
+  justify-content: center;
+  margin-left: 100px;
+  margin-top: 50px;
+  width: 999px;
+  height: 285px;
+  gap: 24px;
+}
+#past .container .wrapper .rasmlar .rasm {
+  width: 225px;
+  height: 285px;
+}
+#past .container .wrapper .rasmlar .rasm .nature {
+  border-top: 12px;
+  border-bottom: 12px;
+}
+#past .container .wrapper .pictures {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-right: 70px;
+  gap: 30px;
+}
+#past .container .wrapper .pictures .one {
+  width: 395px;
+  height: 285px;
+}
+#past .container .wrapper .pictures .two {
+  width: 225px;
+  height: 285px;
+}
+#past .container .wrapper .pictures .three {
+  width: 401px;
+  height: 285px;
+}
+#past .container .wrapper button {
+  margin-top: 80px;
+  width: 159px;
+  height: 52px;
+  background-color: #181818;
+  color: white;
+  margin-left: 530px;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+  border: 2px solid;
+  transition: 0.3s ease-in-out;
+}
+#past .container .wrapper button:hover {
+  background-color: #4452FE;
+  border: 2px solid #4452FE;
+}
+
+#tagi .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding-bottom: 50px;
+  background-color: #181818;
+  padding-top: 20px;
+}
+#tagi .container .wrapper h1 {
+  text-align: center;
+  font-weight: 400;
+  font-size: 52px;
+  margin-top: 20px;
+  line-height: 62px;
+  color: white;
+  letter-spacing: 0.2px;
+}
+#tagi .container .wrapper p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 20px;
+  width: 501px;
+  margin-top: 20px;
+  line-height: 30px;
+  margin-left: 380px;
+  letter-spacing: 0.2px;
+  color: white;
+  text-align: center;
+}
+#tagi .container .wrapper .apps {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 50px;
+  height: 50px;
+}
+#orta .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #181818;
+  padding-bottom: 50px;
+}
+#orta .container .wrapper h1 {
+  font-weight: 400;
+  text-align: center;
+  font-size: 52px;
+  padding-top: 50px;
+  line-height: 62px;
+  color: white;
+  letter-spacing: 0.2px;
+}
+#orta .container .wrapper .kerakli {
+  margin-left: 150px;
+  margin-top: 60px;
+}
+#orta .container .wrapper .kerakli .tortta {
+  display: flex;
+  gap: 20px;
+  margin-top: 100px;
+}
+#orta .container .wrapper .kerakli .beshta {
+  display: flex;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+#oxiri .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #181818;
+  color: white;
+  padding-bottom: 100px;
+}
+#oxiri .container .wrapper {
+  display: flex;
+  justify-content: center;
+}
+#oxiri .container .wrapper .cantext {
+  display: flex;
+  justify-content: space-between;
+  width: 1100px;
+  height: 366px;
+  border-radius: 33px;
+  background-color: #343434;
+}
+#oxiri .container .wrapper .cantext .left {
+  margin-top: 80px;
+  width: 470px;
+  height: 247px;
+  margin-left: 30px;
+}
+#oxiri .container .wrapper .cantext .left h1 {
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 62px;
+  letter-spacing: 0.2px;
+}
+#oxiri .container .wrapper .cantext .left button {
+  width: 202px;
+  height: 52px;
+  font-weight: 500;
+  font-size: 17px;
+  margin-top: 30px;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+  background-color: #FFFFFF;
+  color: #4452FE;
+  border: 1px solid #4452FE;
+  transition: 0.3s ease-in-out;
+}
+#oxiri .container .wrapper .cantext .left button:hover {
+  color: white;
+  background-color: #4452FE;
+}
+#oxiri .container .wrapper .cantext .right img {
+  border-bottom-right-radius: 33px;
+}
+
+footer .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #181818;
+  padding: 100px;
+}
+footer .container .wrapper {
+  display: flex;
+  justify-content: center;
+}/*# sourceMappingURL=style.css.map */
